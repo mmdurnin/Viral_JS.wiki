@@ -4,7 +4,7 @@ Viral is an interactive disease mapping tool. It is meant to convey information 
 
 Wiki Links: 
 
-[Functionality & MVPs](https://github.com/mmdurnin/Viral/wiki/Functionality-&-MVP)
+[Functionality & MVPs](https://github.com/mmdurnin/Viral_JS/wiki/Architecture-&-Technologies)
 
 [Architecture & Technologies](https://github.com/mmdurnin/Viral/wiki/Architecture-&-Technologies)
 
