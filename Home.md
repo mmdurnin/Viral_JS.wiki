@@ -8,6 +8,6 @@ Wiki Links:
 
 [Functionality & MVPs](https://github.com/mmdurnin/Viral_JS/wiki/Functionality-&-MVP)
 
-[Implementation Timeline](https://github.com/mmdurnin/Viral/wiki/Implementation-Timelime)
+[Implementation Timeline](https://github.com/mmdurnin/Viral_JS/wiki/Implementation-Timelime)
 
 [Wireframes](https://github.com/mmdurnin/Viral/wiki/Wireframes)
