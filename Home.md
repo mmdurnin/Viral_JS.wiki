@@ -10,4 +10,4 @@ Wiki Links:
 
 [Implementation Timeline](https://github.com/mmdurnin/Viral_JS/wiki/Implementation-Timelime)
 
-[Wireframes](https://github.com/mmdurnin/Viral/wiki/Wireframes)
+[Wireframes](https://github.com/mmdurnin/Viral_JS/wiki/Wireframes)
